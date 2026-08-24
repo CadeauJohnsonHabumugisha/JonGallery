@@ -1,0 +1,19 @@
+-- media table
+CREATE TABLE IF NOT EXISTS media (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  owner_id INT NOT NULL,
+  filename VARCHAR(255) DEFAULT NULL,
+  storage_path VARCHAR(255) NOT NULL,
+  mime_type VARCHAR(100) NOT NULL,
+  file_size BIGINT DEFAULT 0,
+  media_type VARCHAR(20) DEFAULT 'image',
+  title VARCHAR(191) DEFAULT NULL,
+  description TEXT,
+  category_id INT DEFAULT NULL,
+  visibility VARCHAR(20) DEFAULT 'public',
+  downloads_allowed TINYINT(1) DEFAULT 1,
+  status VARCHAR(50) DEFAULT 'approved',
+  created_at DATETIME DEFAULT CURRENT_TIMESTAMP,
+  updated_at DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  FOREIGN KEY (owner_id) REFERENCES users(id) ON DELETE CASCADE
+);

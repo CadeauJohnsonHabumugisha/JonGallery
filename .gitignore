@@ -1,0 +1,34 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# PHP and Node dependencies
+/vendor/
+/node_modules/
+
+# Runtime uploads and generated thumbnails
+/storage/media/*
+/storage/thumbnails/*
+!/storage/media/.gitkeep
+!/storage/thumbnails/.gitkeep
+
+# Temporary output from the Windows startup script
+/tmp.txt
+/tmp_err.txt
+
+# Coverage and test artifacts
+.phpunit.result.cache
+.phpunit.cache/
+coverage/
+
+# Logs and local databases
+*.log
+*.sqlite
+*.sqlite3
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

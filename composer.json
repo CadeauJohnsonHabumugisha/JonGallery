@@ -1,0 +1,12 @@
+{
+  "name": "jongellery/app",
+  "description": "JonGellery - Professional Image & Video Gallery",
+  "require": {
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}

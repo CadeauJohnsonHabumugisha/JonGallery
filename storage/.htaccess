@@ -1,0 +1,6 @@
+# Deny execution of scripts
+<FilesMatch "\.(php|php[34567]|phtml)$">
+  Deny from all
+</FilesMatch>
+
+Options -Indexes
